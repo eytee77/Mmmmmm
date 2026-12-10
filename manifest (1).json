@@ -1,0 +1,13 @@
+{
+  "background_color": "#999999",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "MICRO INVASION",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "미생물 포식자",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "micro-invasion",
+  "description": "미생물을 조종해 성장시키는 아케이드 게임"
+}
